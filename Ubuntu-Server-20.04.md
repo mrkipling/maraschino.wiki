@@ -12,7 +12,7 @@ Now create systemd service
 
 Copy paste this into the file
 
-`[Unit]
+[Unit]
 Description=Maraschino service
 Wants=network-online.target
 After=network-online.target
@@ -27,7 +27,7 @@ StandardOutput=syslog
 StandardError=syslog
 
 [Install]
-WantedBy=multi-user.target`
+WantedBy=multi-user.target
 
 Reload systemd services
 
